@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1795807539913)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1795888954754)
 
-**Kennedy Space Center (Launch Complex 39A)**
+**Venice Canals, Italy**
 
-Coordinates: 28.6083, -80.6041
+Coordinates: 45.4408, 12.3155
 
-*The historic launch pad where the Apollo 11 mission departed for the moon, now utilized for modern spaceflight.*
+*A city built on more than 100 small islands in a lagoon, making its geospatial mapping heavily reliant on water levels.*
 
-*Last generated: Nov 27, 2026 at 2:25 PM EST*
+*Last generated: Nov 28, 2026 at 1:02 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>

@@ -1,5 +1,5 @@
-**Kennedy Space Center (Launch Complex 39A)**
+**Venice Canals, Italy**
 
-Coordinates: 28.6083, -80.6041
+Coordinates: 45.4408, 12.3155
 
-*The historic launch pad where the Apollo 11 mission departed for the moon, now utilized for modern spaceflight.*
+*A city built on more than 100 small islands in a lagoon, making its geospatial mapping heavily reliant on water levels.*
