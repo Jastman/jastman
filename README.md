@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1795977468819)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796080491957)
 
-**Kamagaya**
+**Flatiron Building, New York**
 
-Coordinates: 35.77683333, 140.00080556
+Coordinates: 40.7411, -73.9897
 
-*Kamagaya (鎌ヶ谷市, Kamagaya-shi) is a city located in Chiba Prefecture, Japan. As of 1 December 2020, the city had an estimated population of  109,941 living in 50,485 households and a population density of 5,200 persons per km2. The total area of the city is 21.08 km2 (8.14 sq mi).*
+*A triangular steel-framed landmark that was never actually the tallest building in New York, despite popular belief.*
 
-*Last generated: Nov 29, 2026 at 1:37 PM EST*
+*Last generated: Nov 30, 2026 at 6:14 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
