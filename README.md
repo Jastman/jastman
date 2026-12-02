@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796080491957)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796197282845)
 
-**Flatiron Building, New York**
+**Montbert**
 
-Coordinates: 40.7411, -73.9897
+Coordinates: 47.0586, -1.4878
 
-*A triangular steel-framed landmark that was never actually the tallest building in New York, despite popular belief.*
+*Montbert (French pronunciation: [mɔ̃bɛʁ] ; Gallo: Montebèrt, Breton: Monteverzh) is a commune in the Loire-Atlantique department in western France. In 1954 it ceded part of its territory to the new commune of Geneston.*
 
-*Last generated: Nov 30, 2026 at 6:14 PM EST*
+*Last generated: Dec 2, 2026 at 2:41 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
