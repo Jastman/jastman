@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796197282845)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796300738137)
 
-**Montbert**
+**Seattle Spheres, Washington**
 
-Coordinates: 47.0586, -1.4878
+Coordinates: 47.6158, -122.3396
 
-*Montbert (French pronunciation: [mɔ̃bɛʁ] ; Gallo: Montebèrt, Breton: Monteverzh) is a commune in the Loire-Atlantique department in western France. In 1954 it ceded part of its territory to the new commune of Geneston.*
+*Three intersecting glass domes serving as an indoor rainforest workspace for Amazon employees in downtown Seattle.*
 
-*Last generated: Dec 2, 2026 at 2:41 AM EST*
+*Last generated: Dec 3, 2026 at 7:25 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
