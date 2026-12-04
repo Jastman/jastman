@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796300738137)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796410215826)
 
-**Seattle Spheres, Washington**
+**Lotus Temple, New Delhi**
 
-Coordinates: 47.6158, -122.3396
+Coordinates: 28.5535, 77.2588
 
-*Three intersecting glass domes serving as an indoor rainforest workspace for Amazon employees in downtown Seattle.*
+*A Bahá'í House of Worship composed of 27 free-standing marble-clad 'petals' arranged in clusters.*
 
-*Last generated: Dec 3, 2026 at 7:25 AM EST*
+*Last generated: Dec 4, 2026 at 1:50 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>

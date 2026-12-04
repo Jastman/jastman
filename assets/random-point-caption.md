@@ -1,5 +1,5 @@
-**Seattle Spheres, Washington**
+**Lotus Temple, New Delhi**
 
-Coordinates: 47.6158, -122.3396
+Coordinates: 28.5535, 77.2588
 
-*Three intersecting glass domes serving as an indoor rainforest workspace for Amazon employees in downtown Seattle.*
+*A Bahá'í House of Worship composed of 27 free-standing marble-clad 'petals' arranged in clusters.*
