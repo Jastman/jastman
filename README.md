@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796410215826)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796496253453)
 
-**Lotus Temple, New Delhi**
+**Luray Caverns**
 
-Coordinates: 28.5535, 77.2588
+Coordinates: 38.66430556, -78.48380556
 
-*A Bahá'í House of Worship composed of 27 free-standing marble-clad 'petals' arranged in clusters.*
+*Luray Caverns, previously Luray Cave, is a cave just west of Luray, Virginia, United States, which has drawn many visitors since its discovery in 1878.  The cavern system is adorned with speleothems such as columns, stalactites, stalagmites, flowstone, and mirrored pools.  The caverns host the Great...*
 
-*Last generated: Dec 4, 2026 at 1:50 PM EST*
+*Last generated: Dec 5, 2026 at 1:44 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
