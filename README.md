@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796496253453)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796582248036)
 
-**Luray Caverns**
+**Shintoku**
 
-Coordinates: 38.66430556, -78.48380556
+Coordinates: 43.07972222, 142.83888889
 
-*Luray Caverns, previously Luray Cave, is a cave just west of Luray, Virginia, United States, which has drawn many visitors since its discovery in 1878.  The cavern system is adorned with speleothems such as columns, stalactites, stalagmites, flowstone, and mirrored pools.  The caverns host the Great...*
+*Shintoku (新得町, Shintoku-chō) is a town located in Tokachi Subprefecture, Hokkaidō, Japan.  As of 30 August 2025, the town had an estimated population of 5,309 in 3143 households, and a population density of 5 people per km2. The total area of the town is 1,063.83 km2 (410.75 sq mi).*
 
-*Last generated: Dec 5, 2026 at 1:44 PM EST*
+*Last generated: Dec 6, 2026 at 1:37 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
