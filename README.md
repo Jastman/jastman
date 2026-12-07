@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796582248036)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796686897997)
 
-**Shintoku**
+**Parilla, South Australia**
 
-Coordinates: 43.07972222, 142.83888889
+Coordinates: -35.29916667, 140.66527778
 
-*Shintoku (新得町, Shintoku-chō) is a town located in Tokachi Subprefecture, Hokkaidō, Japan.  As of 30 August 2025, the town had an estimated population of 5,309 in 3143 households, and a population density of 5 people per km2. The total area of the town is 1,063.83 km2 (410.75 sq mi).*
+*Parilla is a town and a locality in the Australian state of South Australia located in the state's Murray Mallee region about 192 kilometres (119 mi) east of the state capital of Adelaide, about 32 kilometres (20 mi) west of the municipal seat of Pinnaroo and about 14 kilometres (8.7 mi) east of the...*
 
-*Last generated: Dec 6, 2026 at 1:37 PM EST*
+*Last generated: Dec 7, 2026 at 6:41 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
