@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796686897997)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796766870698)
 
-**Parilla, South Australia**
+**Guggenheim Museum, Bilbao**
 
-Coordinates: -35.29916667, 140.66527778
+Coordinates: 43.2686, -2.937
 
-*Parilla is a town and a locality in the Australian state of South Australia located in the state's Murray Mallee region about 192 kilometres (119 mi) east of the state capital of Adelaide, about 32 kilometres (20 mi) west of the municipal seat of Pinnaroo and about 14 kilometres (8.7 mi) east of the...*
+*Designed by Frank Gehry using early 3D aerospace software (CATIA) to calculate its impossible titanium curves.*
 
-*Last generated: Dec 7, 2026 at 6:41 PM EST*
+*Last generated: Dec 8, 2026 at 4:54 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
