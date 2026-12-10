@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796766870698)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1796863345441)
 
-**Guggenheim Museum, Bilbao**
+**Allianz Arena, Munich**
 
-Coordinates: 43.2686, -2.937
+Coordinates: 48.2188, 11.6246
 
-*Designed by Frank Gehry using early 3D aerospace software (CATIA) to calculate its impossible titanium curves.*
+*Known as the 'inflatable boat' due to its exterior of inflated ETFE plastic panels that can change color.*
 
-*Last generated: Dec 8, 2026 at 4:54 PM EST*
+*Last generated: Dec 9, 2026 at 7:42 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
