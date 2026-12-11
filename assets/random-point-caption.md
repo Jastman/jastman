@@ -1,5 +1,5 @@
-**Allianz Arena, Munich**
+**Christ the Redeemer, Rio de Janeiro**
 
-Coordinates: 48.2188, 11.6246
+Coordinates: -22.9519, -43.2105
 
-*Known as the 'inflatable boat' due to its exterior of inflated ETFE plastic panels that can change color.*
+*One of the most photogrammetry-scanned landmarks on Earth, showing up in nearly every 3D Tiles demo reel.*
