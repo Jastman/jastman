@@ -1,5 +1,5 @@
-**Christ the Redeemer, Rio de Janeiro**
+**Þingvellir Rift, Iceland**
 
-Coordinates: -22.9519, -43.2105
+Coordinates: 64.2559, -21.1293
 
-*One of the most photogrammetry-scanned landmarks on Earth, showing up in nearly every 3D Tiles demo reel.*
+*You can literally stand between the North American and Eurasian tectonic plates as they slowly pull apart.*

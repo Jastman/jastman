@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1796958541013)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797044819056)
 
-**Christ the Redeemer, Rio de Janeiro**
+**Þingvellir Rift, Iceland**
 
-Coordinates: -22.9519, -43.2105
+Coordinates: 64.2559, -21.1293
 
-*One of the most photogrammetry-scanned landmarks on Earth, showing up in nearly every 3D Tiles demo reel.*
+*You can literally stand between the North American and Eurasian tectonic plates as they slowly pull apart.*
 
-*Last generated: Dec 10, 2026 at 10:09 PM EST*
+*Last generated: Dec 11, 2026 at 10:06 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
