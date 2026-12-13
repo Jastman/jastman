@@ -1,5 +1,5 @@
-**Þingvellir Rift, Iceland**
+**Taipei 101, Taiwan**
 
-Coordinates: 64.2559, -21.1293
+Coordinates: 25.0339, 121.5645
 
-*You can literally stand between the North American and Eurasian tectonic plates as they slowly pull apart.*
+*Built to withstand Pacific Rim earthquakes, it contains a massive 660-ton tuned mass damper suspended near the top.*

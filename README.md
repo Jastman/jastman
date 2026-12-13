@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797044819056)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797126958546)
 
-**Þingvellir Rift, Iceland**
+**Taipei 101, Taiwan**
 
-Coordinates: 64.2559, -21.1293
+Coordinates: 25.0339, 121.5645
 
-*You can literally stand between the North American and Eurasian tectonic plates as they slowly pull apart.*
+*Built to withstand Pacific Rim earthquakes, it contains a massive 660-ton tuned mass damper suspended near the top.*
 
-*Last generated: Dec 11, 2026 at 10:06 PM EST*
+*Last generated: Dec 12, 2026 at 8:55 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
