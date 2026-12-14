@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797126958546)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797212442911)
 
-**Taipei 101, Taiwan**
+**Machu Picchu, Peru**
 
-Coordinates: 25.0339, 121.5645
+Coordinates: -13.1631, -72.545
 
-*Built to withstand Pacific Rim earthquakes, it contains a massive 660-ton tuned mass damper suspended near the top.*
+*An Incan citadel set high in the Andes Mountains, providing some of the most dramatic 3D terrain elevation data available.*
 
-*Last generated: Dec 12, 2026 at 8:55 PM EST*
+*Last generated: Dec 13, 2026 at 8:40 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
