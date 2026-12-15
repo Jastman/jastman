@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797212442911)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797319664806)
 
-**Machu Picchu, Peru**
+**Louvre Museum, Paris**
 
-Coordinates: -13.1631, -72.545
+Coordinates: 48.8606, 2.3376
 
-*An Incan citadel set high in the Andes Mountains, providing some of the most dramatic 3D terrain elevation data available.*
+*The world's most-visited museum, famous for the stark contrast between its historic palace and modern glass pyramid.*
 
-*Last generated: Dec 13, 2026 at 8:40 PM EST*
+*Last generated: Dec 15, 2026 at 2:27 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>

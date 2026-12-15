@@ -1,5 +1,5 @@
-**Machu Picchu, Peru**
+**Louvre Museum, Paris**
 
-Coordinates: -13.1631, -72.545
+Coordinates: 48.8606, 2.3376
 
-*An Incan citadel set high in the Andes Mountains, providing some of the most dramatic 3D terrain elevation data available.*
+*The world's most-visited museum, famous for the stark contrast between its historic palace and modern glass pyramid.*
