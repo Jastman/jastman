@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797319664806)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797396229766)
 
-**Louvre Museum, Paris**
+**Aysgarth Falls**
 
-Coordinates: 48.8606, 2.3376
+Coordinates: 54.29363611, -1.98222222
 
-*The world's most-visited museum, famous for the stark contrast between its historic palace and modern glass pyramid.*
+*Aysgarth Falls are a triple flight of waterfalls, surrounded by woodland and farmland, carved out by the River Ure over an almost one-mile (two-kilometre) stretch on its descent to mid-Wensleydale in the Yorkshire Dales of England, near the village Aysgarth. The falls are quite spectacular after heavy...*
 
-*Last generated: Dec 15, 2026 at 2:27 AM EST*
+*Last generated: Dec 15, 2026 at 11:43 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
