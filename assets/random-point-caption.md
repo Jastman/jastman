@@ -1,5 +1,5 @@
-**Aysgarth Falls**
+**Stowe, Buckinghamshire**
 
-Coordinates: 54.29363611, -1.98222222
+Coordinates: 52.018, -1.017
 
-*Aysgarth Falls are a triple flight of waterfalls, surrounded by woodland and farmland, carved out by the River Ure over an almost one-mile (two-kilometre) stretch on its descent to mid-Wensleydale in the Yorkshire Dales of England, near the village Aysgarth. The falls are quite spectacular after heavy...*
+*Stowe is a civil parish and former village about two miles (three kilometres) northwest of Buckingham in the unitary authority area of Buckinghamshire, England. The parish includes the hamlets of Boycott, Dadford and Lamport. Stowe House is a Grade I listed country house in the parish and is occupied...*
