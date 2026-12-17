@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797450798348)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797524598477)
 
-**Stowe, Buckinghamshire**
+**Pico de Veleta, Spain**
 
-Coordinates: 52.018, -1.017
+Coordinates: 37.0565, -3.3647
 
-*Stowe is a civil parish and former village about two miles (three kilometres) northwest of Buckingham in the unitary authority area of Buckinghamshire, England. The parish includes the hamlets of Boycott, Dadford and Lamport. Stowe House is a Grade I listed country house in the parish and is occupied...*
+*The highest paved road in Europe, offering an exhausting, high-altitude challenge for serious cyclists.*
 
-*Last generated: Dec 16, 2026 at 2:53 PM EST*
+*Last generated: Dec 17, 2026 at 11:23 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
