@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797610215608)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797694027821)
 
-**Madison County, Georgia**
+**King Abdullah University Hospital**
 
-Coordinates: 34.13, -83.21
+Coordinates: 32.50166667, 35.99416667
 
-*Madison County is a county located in the northeastern part of the U.S. state of Georgia. As of the 2020 census, the population was 30,120. The county seat is Danielsville. The county was created on December 5, 1811. The county's largest city is Comer with a population of 1,200. Madison County was included...*
+*King Abdullah University Hospital (Arabic: مُستشفى الملك المؤسس عبد الله الجامعي), often abbreviated KAUH, is a teaching hospital in Ar Ramtha, Jordan. It is the largest medical structure in the north of the country, serving approximately one million inhabitants from Ramtha, Irbid, Ajloun, Jerash, and...*
 
-*Last generated: Dec 18, 2026 at 11:10 AM EST*
+*Last generated: Dec 19, 2026 at 10:27 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
