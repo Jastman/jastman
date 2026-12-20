@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797694027821)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797781146754)
 
-**King Abdullah University Hospital**
+**Guggenheim Museum, Bilbao**
 
-Coordinates: 32.50166667, 35.99416667
+Coordinates: 43.2686, -2.937
 
-*King Abdullah University Hospital (Arabic: مُستشفى الملك المؤسس عبد الله الجامعي), often abbreviated KAUH, is a teaching hospital in Ar Ramtha, Jordan. It is the largest medical structure in the north of the country, serving approximately one million inhabitants from Ramtha, Irbid, Ajloun, Jerash, and...*
+*Designed by Frank Gehry using early 3D aerospace software (CATIA) to calculate its impossible titanium curves.*
 
-*Last generated: Dec 19, 2026 at 10:27 AM EST*
+*Last generated: Dec 20, 2026 at 10:39 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
