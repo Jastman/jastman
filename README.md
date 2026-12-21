@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797781146754)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797882342597)
 
-**Guggenheim Museum, Bilbao**
+**San Jorge, Samar**
 
-Coordinates: 43.2686, -2.937
+Coordinates: 11.98, 124.82
 
-*Designed by Frank Gehry using early 3D aerospace software (CATIA) to calculate its impossible titanium curves.*
+*San Jorge, officially the Municipality of San Jorge (Waray: Bungto han San Jorge; Tagalog: Bayan ng San Jorge), is a municipality in the province of Samar, Philippines. According to the 2024 census, it has a population of 17,863 people. The town is famous for its Blanca Aurora Falls near Barangay Blanca...*
 
-*Last generated: Dec 20, 2026 at 10:39 AM EST*
+*Last generated: Dec 21, 2026 at 2:45 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
