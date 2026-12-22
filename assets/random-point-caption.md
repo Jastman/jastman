@@ -1,5 +1,5 @@
-**San Jorge, Samar**
+**Rankine (crater)**
 
-Coordinates: 11.98, 124.82
+Coordinates: -3.9, 71.5
 
-*San Jorge, officially the Municipality of San Jorge (Waray: Bungto han San Jorge; Tagalog: Bayan ng San Jorge), is a municipality in the province of Samar, Philippines. According to the 2024 census, it has a population of 17,863 people. The town is famous for its Blanca Aurora Falls near Barangay Blanca...*
+*Rankine is a small lunar impact crater near the eastern limb of the Moon. It lies on the southern floor of the satellite crater Maclaurin B, a 43-kilometer-diameter feature which is located to the southeast of Maclaurin. To the east of Rankine is the crater Gilbert, and directly to the south is von Behring...*

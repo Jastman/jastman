@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1797882342597)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1797960565829)
 
-**San Jorge, Samar**
+**Rankine (crater)**
 
-Coordinates: 11.98, 124.82
+Coordinates: -3.9, 71.5
 
-*San Jorge, officially the Municipality of San Jorge (Waray: Bungto han San Jorge; Tagalog: Bayan ng San Jorge), is a municipality in the province of Samar, Philippines. According to the 2024 census, it has a population of 17,863 people. The town is famous for its Blanca Aurora Falls near Barangay Blanca...*
+*Rankine is a small lunar impact crater near the eastern limb of the Moon. It lies on the southern floor of the satellite crater Maclaurin B, a 43-kilometer-diameter feature which is located to the southeast of Maclaurin. To the east of Rankine is the crater Gilbert, and directly to the south is von Behring...*
 
-*Last generated: Dec 21, 2026 at 2:45 PM EST*
+*Last generated: Dec 22, 2026 at 12:29 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
