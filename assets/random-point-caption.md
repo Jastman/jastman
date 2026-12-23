@@ -1,5 +1,5 @@
-**Rankine (crater)**
+**Vatnajökull Glacier, Iceland**
 
-Coordinates: -3.9, 71.5
+Coordinates: 64.4128, -16.8315
 
-*Rankine is a small lunar impact crater near the eastern limb of the Moon. It lies on the southern floor of the satellite crater Maclaurin B, a 43-kilometer-diameter feature which is located to the southeast of Maclaurin. To the east of Rankine is the crater Gilbert, and directly to the south is von Behring...*
+*The largest ice cap in Iceland, covering active volcanoes and providing an intense white-out contrast in 3D data.*
