@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798046200275)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798132051530)
 
-**Vatnajökull Glacier, Iceland**
+**Nuriootpa, South Australia**
 
-Coordinates: 64.4128, -16.8315
+Coordinates: -34.46666667, 138.98333333
 
-*The largest ice cap in Iceland, covering active volcanoes and providing an intense white-out contrast in 3D data.*
+*Nuriootpa ( NURE-ee-UUT-pə) is a town in South Australia and the major commercial centre of the Barossa Valley, about an hour's drive north of the state capital, Adelaide. The name of the town is reputed to be the local Aboriginal word for "meeting place". Nuriootpa is situated at the north end of the...*
 
-*Last generated: Dec 23, 2026 at 12:16 PM EST*
+*Last generated: Dec 24, 2026 at 12:07 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
