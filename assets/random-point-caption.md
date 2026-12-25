@@ -1,5 +1,5 @@
-**Nuriootpa, South Australia**
+**KRVA (AM)**
 
-Coordinates: -34.46666667, 138.98333333
+Coordinates: 32.73986111, -96.71166667
 
-*Nuriootpa ( NURE-ee-UUT-pə) is a town in South Australia and the major commercial centre of the Barossa Valley, about an hour's drive north of the state capital, Adelaide. The name of the town is reputed to be the local Aboriginal word for "meeting place". Nuriootpa is situated at the north end of the...*
+*KRVA (1600 kHz), branded as "VVA 1600AM", is a commercial AM radio station, licensed to Cockrell Hill, Texas, and serving the Dallas-Fort Worth Metroplex.  It is owned by Lrad Media, LLC, and broadcasts a full service Vietnamese radio format, featuring pop music and talk. By day it is powered at 25,000...*

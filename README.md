@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798132051530)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798218650237)
 
-**Nuriootpa, South Australia**
+**KRVA (AM)**
 
-Coordinates: -34.46666667, 138.98333333
+Coordinates: 32.73986111, -96.71166667
 
-*Nuriootpa ( NURE-ee-UUT-pə) is a town in South Australia and the major commercial centre of the Barossa Valley, about an hour's drive north of the state capital, Adelaide. The name of the town is reputed to be the local Aboriginal word for "meeting place". Nuriootpa is situated at the north end of the...*
+*KRVA (1600 kHz), branded as "VVA 1600AM", is a commercial AM radio station, licensed to Cockrell Hill, Texas, and serving the Dallas-Fort Worth Metroplex.  It is owned by Lrad Media, LLC, and broadcasts a full service Vietnamese radio format, featuring pop music and talk. By day it is powered at 25,000...*
 
-*Last generated: Dec 24, 2026 at 12:07 PM EST*
+*Last generated: Dec 25, 2026 at 12:10 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
