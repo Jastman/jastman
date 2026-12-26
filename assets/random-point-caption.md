@@ -1,5 +1,5 @@
-**KRVA (AM)**
+**CERN (The Globe of Science), Switzerland**
 
-Coordinates: 32.73986111, -96.71166667
+Coordinates: 46.2334, 6.0531
 
-*KRVA (1600 kHz), branded as "VVA 1600AM", is a commercial AM radio station, licensed to Cockrell Hill, Texas, and serving the Dallas-Fort Worth Metroplex.  It is owned by Lrad Media, LLC, and broadcasts a full service Vietnamese radio format, featuring pop music and talk. By day it is powered at 25,000...*
+*The surface-level visitor center sitting directly above the massive subterranean Large Hadron Collider ring.*

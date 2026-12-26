@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798218650237)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798301237702)
 
-**KRVA (AM)**
+**CERN (The Globe of Science), Switzerland**
 
-Coordinates: 32.73986111, -96.71166667
+Coordinates: 46.2334, 6.0531
 
-*KRVA (1600 kHz), branded as "VVA 1600AM", is a commercial AM radio station, licensed to Cockrell Hill, Texas, and serving the Dallas-Fort Worth Metroplex.  It is owned by Lrad Media, LLC, and broadcasts a full service Vietnamese radio format, featuring pop music and talk. By day it is powered at 25,000...*
+*The surface-level visitor center sitting directly above the massive subterranean Large Hadron Collider ring.*
 
-*Last generated: Dec 25, 2026 at 12:10 PM EST*
+*Last generated: Dec 26, 2026 at 11:07 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
