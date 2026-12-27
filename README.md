@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798301237702)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798390524755)
 
-**CERN (The Globe of Science), Switzerland**
+**Downtown Philadelphia, Pennsylvania**
 
-Coordinates: 46.2334, 6.0531
+Coordinates: 39.9526, -75.1652
 
-*The surface-level visitor center sitting directly above the massive subterranean Large Hadron Collider ring.*
+*Home to William Penn atop City Hall, looking over a dense, thriving spatial computing and tech community.*
 
-*Last generated: Dec 26, 2026 at 11:07 AM EST*
+*Last generated: Dec 27, 2026 at 11:55 AM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>

@@ -1,5 +1,5 @@
-**CERN (The Globe of Science), Switzerland**
+**Downtown Philadelphia, Pennsylvania**
 
-Coordinates: 46.2334, 6.0531
+Coordinates: 39.9526, -75.1652
 
-*The surface-level visitor center sitting directly above the massive subterranean Large Hadron Collider ring.*
+*Home to William Penn atop City Hall, looking over a dense, thriving spatial computing and tech community.*
