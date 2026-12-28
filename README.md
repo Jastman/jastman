@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798390524755)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798490581792)
 
-**Downtown Philadelphia, Pennsylvania**
+**Alfredo Di Stéfano Stadium**
 
-Coordinates: 39.9526, -75.1652
+Coordinates: 40.47666667, -3.61416667
 
-*Home to William Penn atop City Hall, looking over a dense, thriving spatial computing and tech community.*
+*The Alfredo Di Stéfano Stadium (Spanish: Estadio Alfredo Di Stéfano) is a football stadium in Madrid, Spain. It is named after Real Madrid's former player Alfredo Di Stéfano (1926–2014). The stadium is used by Real Madrid Femenino and Real Madrid Castilla.*
 
-*Last generated: Dec 27, 2026 at 11:55 AM EST*
+*Last generated: Dec 28, 2026 at 3:43 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
