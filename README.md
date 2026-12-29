@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798490581792)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798566566836)
 
-**Alfredo Di Stéfano Stadium**
+**Washington Lake Township, Sibley County, Minnesota**
 
-Coordinates: 40.47666667, -3.61416667
+Coordinates: 44.68444444, -93.94972222
 
-*The Alfredo Di Stéfano Stadium (Spanish: Estadio Alfredo Di Stéfano) is a football stadium in Madrid, Spain. It is named after Real Madrid's former player Alfredo Di Stéfano (1926–2014). The stadium is used by Real Madrid Femenino and Real Madrid Castilla.*
+*Washington Lake Township is a township in Sibley County, Minnesota, United States. The population was 506 at the 2000 census. Washington Lake Township was organized in 1858, and named after Washington Lake.*
 
-*Last generated: Dec 28, 2026 at 3:43 PM EST*
+*Last generated: Dec 29, 2026 at 12:49 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
