@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798566566836)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798652015918)
 
-**Washington Lake Township, Sibley County, Minnesota**
+**Bradford-on-Tone**
 
-Coordinates: 44.68444444, -93.94972222
+Coordinates: 50.999, -3.1799
 
-*Washington Lake Township is a township in Sibley County, Minnesota, United States. The population was 506 at the 2000 census. Washington Lake Township was organized in 1858, and named after Washington Lake.*
+*Bradford-on-Tone is a village and civil parish in Wellington, Somerset, England, situated on the River Tone 4 miles (6.4 km) south west of Taunton. The parish, which includes Tone Green and Hele, has a population of 622. The village is centred on the meeting of three roads: two of these come from the...*
 
-*Last generated: Dec 29, 2026 at 12:49 PM EST*
+*Last generated: Dec 30, 2026 at 12:33 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>
