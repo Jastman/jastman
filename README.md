@@ -18,15 +18,15 @@ I work at the intersection of **3D/geospatial, XR, and dev relations** at [Cesiu
 ---
 ### 🌍 Daily Render: A Random Corner of the Earth, Picked Every Day
 <!-- START_LOCATION -->
-![Cesium Daily World Zoom](assets/random-point.gif?v=1798652015918)
+![Cesium Daily World Zoom](assets/random-point.gif?v=1798739293055)
 
-**Bradford-on-Tone**
+**Maruoka Castle**
 
-Coordinates: 50.999, -3.1799
+Coordinates: 36.152347, 136.272097
 
-*Bradford-on-Tone is a village and civil parish in Wellington, Somerset, England, situated on the River Tone 4 miles (6.4 km) south west of Taunton. The parish, which includes Tone Green and Hele, has a population of 622. The village is centred on the meeting of three roads: two of these come from the...*
+*Maruoka Castle (丸岡城, Maruoka-jō) is a hirayama-style Japanese castle located in the Maruoka neighbourhood of the city of Sakai, Fukui Prefecture, in the Hokuriku region of Japan. It also called Kasumi-ga-jō (霞ヶ城, Mist Castle) due to the legend that whenever an enemy approaches the castle, a thick mist...*
 
-*Last generated: Dec 30, 2026 at 12:33 PM EST*
+*Last generated: Dec 31, 2026 at 12:48 PM EST*
 <!-- END_LOCATION -->
 
 <small>Refreshes daily via GitHub Actions + CesiumJS.</small>

@@ -1,5 +1,5 @@
-**Bradford-on-Tone**
+**Maruoka Castle**
 
-Coordinates: 50.999, -3.1799
+Coordinates: 36.152347, 136.272097
 
-*Bradford-on-Tone is a village and civil parish in Wellington, Somerset, England, situated on the River Tone 4 miles (6.4 km) south west of Taunton. The parish, which includes Tone Green and Hele, has a population of 622. The village is centred on the meeting of three roads: two of these come from the...*
+*Maruoka Castle (丸岡城, Maruoka-jō) is a hirayama-style Japanese castle located in the Maruoka neighbourhood of the city of Sakai, Fukui Prefecture, in the Hokuriku region of Japan. It also called Kasumi-ga-jō (霞ヶ城, Mist Castle) due to the legend that whenever an enemy approaches the castle, a thick mist...*
