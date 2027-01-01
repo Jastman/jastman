@@ -1,5 +1,5 @@
-**Maruoka Castle**
+**East Texas Arboretum and Botanical Society**
 
-Coordinates: 36.152347, 136.272097
+Coordinates: 32.2129, -95.8785
 
-*Maruoka Castle (丸岡城, Maruoka-jō) is a hirayama-style Japanese castle located in the Maruoka neighbourhood of the city of Sakai, Fukui Prefecture, in the Hokuriku region of Japan. It also called Kasumi-ga-jō (霞ヶ城, Mist Castle) due to the legend that whenever an enemy approaches the castle, a thick mist...*
+*The East Texas Arboretum and Botanical Society "ETABS" (over 100 acres) is an arboretum and collection of botanical gardens and historical buildings located at 1601 Patterson Road, Athens, Texas in the United States. It is open daily, an admission fee is charged.  ETABS is a not-for-profit recognized...*
