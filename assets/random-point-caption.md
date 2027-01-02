@@ -1,5 +1,5 @@
-**East Texas Arboretum and Botanical Society**
+**Northwood, Iowa**
 
-Coordinates: 32.2129, -95.8785
+Coordinates: 43.44416667, -93.21583333
 
-*The East Texas Arboretum and Botanical Society "ETABS" (over 100 acres) is an arboretum and collection of botanical gardens and historical buildings located at 1601 Patterson Road, Athens, Texas in the United States. It is open daily, an admission fee is charged.  ETABS is a not-for-profit recognized...*
+*Northwood is a city in and the county seat of Worth County, Iowa, United States, along the Shell Rock River. The population was 2,072 at the time of the 2020 census. Northwood is part of the Mason City Micropolitan Statistical Area.*
